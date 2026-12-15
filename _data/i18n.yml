@@ -1,0 +1,81 @@
+# Interface text for the two languages. Page content lives in the .md files.
+cn:
+  site_title: 陈一龙
+  hello: 你好，我是
+  role_prefix: 专注于
+  stats:
+    publications: 发表论文
+    patents: 授权发明专利
+    software: 软件著作权
+    fundings: 参与科研项目
+    years: 年科研经历
+  about: 简介
+  interests: 研究兴趣
+  journey: 经历
+  experience: 工作经历
+  education: 教育背景
+  latest: 最新成果
+  view_all: 查看全部
+  contact: 联系方式
+  address: 地址
+  theme: 切换深色/浅色
+  menu: 菜单
+  switch_lang: English
+  footer: 基于 GitHub Pages 与 Jekyll 构建
+  pubs:
+    search: 搜索标题、期刊、作者…
+    all: 全部
+    first: 第一/共同第一作者
+    shown: 篇
+    per_year: 年度发表数量
+    first_badge: 第一作者
+    cofirst_badge: 共同第一作者
+    corr_badge: 通讯作者
+    reset: 清除筛选
+    none: 没有匹配的论文
+  funds:
+    timeline: 项目时间线
+    today: 今天
+    grant: 项目编号
+    amount: 经费
+  awards_title: 荣誉与竞赛
+en:
+  site_title: Yilong Chen
+  hello: Hi, I'm
+  role_prefix: Working on
+  stats:
+    publications: Publications
+    patents: Invention patents
+    software: Software copyrights
+    fundings: Funded projects
+    years: Years in research
+  about: About
+  interests: Research interests
+  journey: Journey
+  experience: Work experience
+  education: Education
+  latest: Latest publications
+  view_all: View all
+  contact: Contact
+  address: Address
+  theme: Toggle dark / light
+  menu: Menu
+  switch_lang: 中文
+  footer: Built with GitHub Pages & Jekyll
+  pubs:
+    search: Search title, journal, author…
+    all: All
+    first: First / co-first author
+    shown: papers
+    per_year: Publications per year
+    first_badge: First author
+    cofirst_badge: Co-first author
+    corr_badge: Corresponding
+    reset: Clear filters
+    none: No matching publications
+  funds:
+    timeline: Project timeline
+    today: Today
+    grant: Grant No.
+    amount: Funding
+  awards_title: Honors & competitions
