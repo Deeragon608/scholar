@@ -265,6 +265,8 @@
     var none = el("div", "pub-none", T.pubs.none);
     none.hidden = true;
 
+    var artHead = $(".articles-head h2", content);
+    if (artHead) artHead.setAttribute("data-count", total);
     var firstH = groups.length ? groups[0].h : null;
     if (firstH) { content.insertBefore(tools, firstH); content.insertBefore(none, firstH); }
     watch(chart, function () { chart.classList.add("in"); });

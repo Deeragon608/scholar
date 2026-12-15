@@ -8,15 +8,16 @@ subtitle: 2019 年至今发表的学术论文与著作
 lang: cn
 ---
 
-**主要科研成果** (2019年 - 至今)<br>
-**<sup>\*</sup>** 表示通讯作者<br>
-**<sup>\#</sup>** 表示共同第一作者<br>
-
 <div class="books" markdown="0">
   <h3>著作</h3>
   <ul>
     <li><span class="book-title">《医学数据科学》</span>张伟 主编，四川大学出版社，2024 年。ISBN 978-7-5690-6562-6。<span class="book-role">参编 · 编写约 2 万字</span></li>
   </ul>
+</div>
+
+<div class="articles-head" markdown="0">
+  <h2>学术论文</h2>
+  <p><sup>*</sup> 通讯作者　<sup>#</sup> 共同第一作者</p>
 </div>
 
 ### 2026

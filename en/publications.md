@@ -8,15 +8,16 @@ subtitle: Peer-reviewed articles and books since 2019
 lang: en
 ---
 
-**Refereed Publications** (from 2019 to present)<br>
-**<sup>\*</sup>** indicates the corresponding author<br>
-**<sup>\#</sup>** indicates equal contribution and shared first authorship
-
 <div class="books" markdown="0">
   <h3>Books</h3>
   <ul>
     <li><span class="book-title"><em>Medical Data Science</em> (医学数据科学)</span>Wei Zhang (Ed.), Sichuan University Press, 2024. ISBN 978-7-5690-6562-6.<span class="book-role">Contributing author · ~20,000 Chinese characters</span></li>
   </ul>
+</div>
+
+<div class="articles-head" markdown="0">
+  <h2>Journal Articles</h2>
+  <p><sup>*</sup> corresponding author&nbsp;&nbsp; <sup>#</sup> equal contribution (co-first author)</p>
 </div>
 
 ### 2026
