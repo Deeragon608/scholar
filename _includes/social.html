@@ -1,0 +1,6 @@
+{% assign o = site.owner %}
+{% if o.email %}<a class="social" href="mailto:{{ o.email }}" title="Email"><svg><use href="#i-mail"/></svg><span>{{ o.email }}</span></a>{% endif %}
+{% if o.scholar %}<a class="social" href="{{ o.scholar }}" target="_blank" rel="noopener" title="Google Scholar"><svg><use href="#i-scholar"/></svg><span>Scholar</span></a>{% endif %}
+{% if o.orcid %}<a class="social" href="https://orcid.org/{{ o.orcid }}" target="_blank" rel="noopener" title="ORCID"><svg><use href="#i-orcid"/></svg><span>ORCID</span></a>{% endif %}
+{% if o.researchgate %}<a class="social" href="{{ o.researchgate }}" target="_blank" rel="noopener" title="ResearchGate"><svg><use href="#i-rg"/></svg><span>ResearchGate</span></a>{% endif %}
+{% if o.github %}<a class="social" href="https://github.com/{{ o.github }}" target="_blank" rel="noopener" title="GitHub"><svg><use href="#i-github"/></svg><span>GitHub</span></a>{% endif %}

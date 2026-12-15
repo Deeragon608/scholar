@@ -1,0 +1,36 @@
+{% assign t = site.data.i18n[page.lang] %}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.key == "home" %}{{ t.site_title }}{% if page.lang == "cn" %} · {{ site.owner.name }}{% else %} · {{ site.owner.name_cn }}{% endif %}{% else %}{{ page.title }} · {{ t.site_title }}{% endif %}</title>
+<meta name="description" content="{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}">
+<meta name="author" content="{{ site.owner.name }}">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0b1020">
+<link rel="canonical" href="{{ site.url }}{{ page.url | remove: 'index.html' }}">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="{{ site.owner.name }} · {{ site.owner.name_cn }}">
+<meta property="og:description" content="{{ site.description }}">
+<meta property="og:url" content="{{ site.url }}{{ page.url | remove: 'index.html' }}">
+<meta property="og:image" content="{{ site.url }}{{ site.owner.avatar }}">
+<link rel="icon" href="{{ site.owner.avatar }}">
+<link rel="apple-touch-icon" href="{{ site.owner.avatar }}">
+<script>
+  // Apply the saved theme before first paint to avoid a flash.
+  document.documentElement.className += " js";
+  (function () {
+    try {
+      var s = localStorage.getItem("theme");
+      if (s === "light" || s === "dark") document.documentElement.setAttribute("data-theme", s);
+    } catch (e) {}
+  })();
+</script>
+<link rel="stylesheet" href="/assets/css/site.css">
+{% if site.google_analytics and site.google_analytics != "" %}
+<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', '{{ site.google_analytics }}');
+</script>
+{% endif %}

@@ -1,0 +1,8 @@
+{% assign t = site.data.i18n[page.lang] %}
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-social">{% include social.html %}</div>
+    <p>&copy; {{ site.time | date: '%Y' }} {{ site.owner.name }} · {{ site.owner.name_cn }} &nbsp;·&nbsp; {{ t.footer }} &nbsp;·&nbsp; <a href="https://github.com/{{ site.owner.github }}/scholar" target="_blank" rel="noopener">Source</a></p>
+  </div>
+  <a class="to-top" href="#top" aria-label="Top"><svg><use href="#i-up"/></svg></a>
+</footer>

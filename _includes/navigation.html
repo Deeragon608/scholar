@@ -1,0 +1,28 @@
+{% assign t = site.data.i18n[page.lang] %}
+{% if page.lang == "en" %}{% assign links = site.en_links %}{% assign home = "/en/index/" %}{% else %}{% assign links = site.cn_links %}{% assign home = "/" %}{% endif %}
+{% comment %} Find the same page in the other language for the language switch. {% endcomment %}
+{% assign alt_url = "/" %}
+{% if page.lang == "cn" %}{% assign alt_url = "/en/index/" %}{% endif %}
+{% assign siblings = site.pages | where: "key", page.key %}
+{% for p in siblings %}{% if p.lang != page.lang %}{% assign alt_url = p.url %}{% endif %}{% endfor %}
+<div class="progress" aria-hidden="true"><span></span></div>
+<header class="nav" id="top">
+  <div class="nav-inner">
+    <a class="brand" href="{{ home }}">
+      <img src="{{ site.owner.avatar }}" alt="" width="34" height="34">
+      <span>{{ t.site_title }}</span>
+    </a>
+    <nav class="nav-links" id="nav-links" aria-label="Main">
+      {% for link in links %}
+      <a href="{{ link.url }}"{% if page.url == link.url %} class="active" aria-current="page"{% endif %}>{{ link.title }}</a>
+      {% endfor %}
+    </nav>
+    <div class="nav-tools">
+      <a class="tool lang" href="{{ alt_url }}" title="{{ t.switch_lang }}"><svg><use href="#i-globe"/></svg><span>{{ t.switch_lang }}</span></a>
+      <button class="tool" id="theme-toggle" type="button" title="{{ t.theme }}" aria-label="{{ t.theme }}">
+        <svg class="sun"><use href="#i-sun"/></svg><svg class="moon"><use href="#i-moon"/></svg>
+      </button>
+      <button class="tool menu-btn" id="menu-btn" type="button" aria-label="{{ t.menu }}" aria-expanded="false" aria-controls="nav-links"><svg><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>

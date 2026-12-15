@@ -1,0 +1,89 @@
+---
+layout: default
+---
+{% assign t = site.data.i18n[page.lang] %}
+{% if page.lang == "en" %}{% assign pre = "/en/" %}{% else %}{% assign pre = "/cn/" %}{% endif %}
+
+{% comment %} Counters are computed from the other pages, so they update automatically. {% endcomment %}
+{% assign n_pub = 0 %}{% assign n_pat = 0 %}{% assign n_sw = 0 %}{% assign n_fund = 0 %}
+{% for p in site.pages %}
+  {% if p.key == "publications" and p.lang == "en" %}{% assign n_pub = p.content | split: "Yilong Chen" | size | minus: 1 %}{% endif %}
+  {% if p.key == "patents" and p.lang == "cn" %}
+    {% assign n_pat = p.content | split: 'name="专利' | size | minus: 1 %}
+    {% assign n_sw = p.content | split: 'name="软著' | size | minus: 1 %}
+  {% endif %}
+  {% if p.key == "fundings" and p.lang == "en" %}{% assign n_fund = p.content | split: "Grant No." | size | minus: 1 %}{% endif %}
+{% endfor %}
+{% assign this_year = site.time | date: "%Y" | plus: 0 %}
+{% assign n_years = this_year | minus: page.research_since %}
+
+<section class="hero">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <p class="eyebrow reveal">{{ t.hello }}</p>
+      <h1 class="hero-name reveal"><span class="grad">{{ page.name }}</span><small>{{ page.name_alt }}</small></h1>
+      <p class="hero-role reveal">{{ page.role }}</p>
+      <p class="hero-type reveal">{{ t.role_prefix }} <span class="typed" data-words="{{ page.interests | map: 'name' | join: '|' }}"></span><span class="caret"></span></p>
+      <ul class="hero-aff reveal">
+        {% for a in page.affiliations %}<li><svg><use href="#i-building"/></svg>{{ a }}</li>{% endfor %}
+        <li><svg><use href="#i-pin"/></svg>{{ page.address }}</li>
+      </ul>
+      <div class="hero-social reveal">{% include social.html %}</div>
+    </div>
+    <div class="hero-photo reveal">
+      <div class="ring"></div>
+      <div class="frame"><img src="{{ site.owner.photo }}" alt="{{ page.name }}" width="608" height="912"></div>
+      <div class="orbit"><span></span><span></span><span></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="container stats">
+  <a class="stat reveal" href="{{ pre }}publications/"><svg><use href="#i-doc"/></svg><b class="count" data-to="{{ n_pub }}">{{ n_pub }}</b><span>{{ t.stats.publications }}</span></a>
+  <a class="stat reveal" href="{{ pre }}patents/"><svg><use href="#i-bulb"/></svg><b class="count" data-to="{{ n_pat }}">{{ n_pat }}</b><span>{{ t.stats.patents }}</span></a>
+  <a class="stat reveal" href="{{ pre }}patents/"><svg><use href="#i-code"/></svg><b class="count" data-to="{{ n_sw }}">{{ n_sw }}</b><span>{{ t.stats.software }}</span></a>
+  <a class="stat reveal" href="{{ pre }}fundings/"><svg><use href="#i-coin"/></svg><b class="count" data-to="{{ n_fund }}">{{ n_fund }}</b><span>{{ t.stats.fundings }}</span></a>
+  <div class="stat reveal"><svg><use href="#i-clock"/></svg><b class="count" data-to="{{ n_years }}" data-suffix="+">{{ n_years }}+</b><span>{{ t.stats.years }}</span></div>
+</section>
+
+<section class="container section about">
+  <div class="card prose reveal">
+    <h2 class="section-title">{{ t.about }}</h2>
+{{ content }}
+  </div>
+  <div class="interests">
+    <h2 class="section-title reveal">{{ t.interests }}</h2>
+    <div class="interest-grid">
+      {% for i in page.interests %}
+      <div class="interest card reveal" style="--d: {{ forloop.index0 }}"><span class="ico"><svg><use href="#i-{{ i.icon }}"/></svg></span><span>{{ i.name }}</span></div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="container section">
+  <h2 class="section-title reveal">{{ t.journey }}</h2>
+  <div class="journey">
+    <div class="timeline reveal">
+      <h3><svg><use href="#i-brief"/></svg>{{ t.experience }}</h3>
+      {% for e in page.experience %}
+      <div class="tl-item"><span class="tl-when">{{ e.when }}</span><b>{{ e.what }}</b><span>{{ e.where }}</span></div>
+      {% endfor %}
+    </div>
+    <div class="timeline reveal">
+      <h3><svg><use href="#i-cap"/></svg>{{ t.education }}</h3>
+      {% for e in page.education %}
+      <div class="tl-item"><span class="tl-when">{{ e.when }}</span><b>{{ e.what }}</b><span>{{ e.where }}</span></div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="container section latest" id="latest" data-src="{{ pre }}publications/" hidden>
+  <div class="section-head reveal">
+    <h2 class="section-title">{{ t.latest }}</h2>
+    <a class="more" href="{{ pre }}publications/">{{ t.view_all }} <svg><use href="#i-arrow"/></svg></a>
+  </div>
+  <ol class="latest-list"></ol>
+</section>

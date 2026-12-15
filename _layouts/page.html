@@ -1,0 +1,15 @@
+---
+layout: default
+---
+<section class="page-hero">
+  <div class="container">
+    {% if page.eyebrow %}<p class="eyebrow">{{ page.eyebrow }}</p>{% endif %}
+    <h1 class="page-title"><span class="grad">{{ page.title }}</span></h1>
+    {% if page.subtitle %}<p class="page-sub">{{ page.subtitle }}</p>{% endif %}
+  </div>
+</section>
+<div class="container">
+  <article class="prose card reveal" id="content">
+{{ content }}
+  </article>
+</div>

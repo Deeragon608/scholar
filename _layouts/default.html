@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="{% if page.lang == 'en' %}en{% else %}zh-CN{% endif %}">
+<head>
+{% include head.html %}
+</head>
+<body class="page-{{ page.key }}" data-lang="{{ page.lang }}">
+{% include icons.html %}
+<div class="bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><div class="grid"></div></div>
+{% include navigation.html %}
+<main id="main">
+{{ content }}
+</main>
+{% include footer.html %}
+<script id="i18n" type="application/json">{{ site.data.i18n[page.lang] | jsonify }}</script>
+<script src="/assets/js/site.js" defer></script>
+</body>
+</html>
