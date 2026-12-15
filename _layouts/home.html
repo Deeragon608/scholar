@@ -24,7 +24,7 @@ layout: default
       <p class="eyebrow reveal">{{ t.hello }}</p>
       <h1 class="hero-name reveal"><span class="grad">{{ page.display_name }}</span><small>{{ page.name_alt }}</small></h1>
       <p class="hero-role reveal">{{ page.role }}</p>
-      <div class="hero-focus reveal"><span>{{ t.role_prefix }}</span>{% for i in page.interests %}<span class="focus-chip"><svg><use href="#i-{{ i.icon }}"/></svg>{{ i.name }}</span>{% endfor %}</div>
+      <p class="hero-focus reveal"><span class="focus-label">{{ t.role_prefix }}</span><span class="focus-items">{% for i in page.interests %}<span>{{ i.name }}</span>{% endfor %}</span></p>
       <ul class="hero-aff reveal">
         {% for a in page.affiliations %}<li><svg><use href="#i-building"/></svg>{{ a }}</li>{% endfor %}
         <li><svg><use href="#i-pin"/></svg>{{ page.address }}</li>

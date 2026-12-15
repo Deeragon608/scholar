@@ -217,34 +217,35 @@ svg { width: 1em; height: 1em; flex: none; }
 .hero { position: relative; padding: 56px 0 40px; }
 #net { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; opacity: .9;
   mask-image: linear-gradient(to bottom, #000 60%, transparent); -webkit-mask-image: linear-gradient(to bottom, #000 60%, transparent); }
-.hero-grid { display: grid; grid-template-columns: 1.25fr .75fr; gap: 48px; align-items: center; }
+.hero-grid { display: grid; grid-template-columns: 1.4fr .6fr; gap: 48px; align-items: center; }
 .hero-name { margin: 0; font-size: clamp(2.6rem, 6.4vw, 4.6rem); line-height: 1.05; font-weight: 900; letter-spacing: -.03em; }
 .hero-name small { display: block; margin-top: .45rem; font-size: .34em; font-weight: 700; letter-spacing: .02em; color: var(--text-3); }
-.hero-role { margin: 1.1rem 0 .4rem; font-size: 1.1rem; font-weight: 600; color: var(--text); }
-.hero-focus { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: .2rem 0 1.4rem; color: var(--text-2); font-size: .98rem; }
-.hero-focus > span:first-child { margin-right: 2px; }
-.focus-chip {
-  display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 999px; font-size: .9rem; font-weight: 700;
-  color: var(--accent); background: var(--accent-soft); border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent);
+.hero-role { margin: 1.1rem 0 .9rem; font-size: 1.1rem; font-weight: 600; color: var(--text); }
+.hero-focus {
+  display: flex; align-items: baseline; gap: 14px; margin: 0 0 1.5rem; padding: 12px 0 0;
+  border-top: 1px solid var(--border); font-size: 1rem; line-height: 1.8;
 }
-.focus-chip:nth-child(odd) { color: var(--accent-2); background: var(--accent-2-soft); border-color: color-mix(in srgb, var(--accent-2) 25%, transparent); }
-.focus-chip svg { width: 15px; height: 15px; }
+.focus-label { flex: none; font-size: .78rem; font-weight: 700; letter-spacing: .12em; color: var(--text-3); }
+.focus-items { display: flex; flex-wrap: wrap; column-gap: 0; font-weight: 700; color: var(--text); }
+.focus-items span { white-space: nowrap; }
+.focus-items span:not(:last-child)::after { content: "/"; margin: 0 .7em; font-weight: 400; color: var(--accent); opacity: .7; }
+@media (max-width: 560px) { .hero-focus { flex-direction: column; gap: 4px; } }
 .hero-aff { list-style: none; margin: 0 0 1.6rem; padding: 0; display: grid; gap: .35rem; color: var(--text-2); font-size: .95rem; }
 .hero-aff li { display: flex; gap: .6rem; align-items: flex-start; }
 .hero-aff svg { margin-top: .3em; color: var(--accent); }
-.hero-social, .footer-social { display: flex; flex-wrap: wrap; gap: 10px; }
+.hero-social, .footer-social { display: flex; flex-wrap: wrap; gap: 8px; }
 .social {
-  display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 999px; font-size: .9rem; font-weight: 600;
+  display: inline-flex; align-items: center; gap: 7px; padding: 8px 14px; border-radius: 999px; font-size: .86rem; font-weight: 600;
   color: var(--text); background: var(--surface); border: 1px solid var(--border); box-shadow: var(--shadow);
   transition: transform .2s, border-color .2s, color .2s, box-shadow .2s;
 }
-.social svg { width: 18px; height: 18px; color: var(--accent-2); }
+.social svg { width: 16px; height: 16px; color: var(--accent-2); }
 .social:hover { transform: translateY(-2px); border-color: var(--accent); color: var(--accent); box-shadow: var(--shadow-lg); }
 .social:first-child { background: var(--grad); color: #fff; border-color: transparent; }
 .social:first-child svg { color: #fff; }
 .social:first-child:hover { color: #fff; }
 
-.hero-photo { position: relative; justify-self: center; width: min(340px, 80vw); aspect-ratio: 3 / 4; }
+.hero-photo { position: relative; justify-self: center; width: min(320px, 100%); aspect-ratio: 3 / 4; }
 .hero-photo .frame {
   position: absolute; inset: 0; border-radius: 28px; overflow: hidden; box-shadow: var(--shadow-lg);
   transform: perspective(900px) rotateY(var(--ry, 0deg)) rotateX(var(--rx, 0deg)); transition: transform .3s ease-out;
