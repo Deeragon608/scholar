@@ -1,0 +1,24 @@
+{% comment %}
+  Counts achievements from the content pages so the home page updates itself.
+  Each page may be raw Markdown or already-rendered HTML at this point, so both forms are counted.
+  Sets: n_pub, n_first (first or co-first author), n_pat, n_sw, n_fund, n_years.
+{% endcomment %}
+{% assign n_pub = 0 %}{% assign n_first = 0 %}{% assign n_pat = 0 %}{% assign n_sw = 0 %}{% assign n_fund = 0 %}
+{% for p in site.pages %}
+  {% if p.key == "publications" and p.lang == "en" %}
+    {% assign n_pub = p.content | split: "Yilong Chen" | size | minus: 1 %}
+    {% assign lead_md = p.content | split: "- **Yilong Chen" | size | minus: 1 %}
+    {% assign lead_html = p.content | split: "<li><strong>Yilong Chen" | size | minus: 1 %}
+    {% assign lead_mark_md = p.content | split: "- **Yilong Chen<sup>" | size | minus: 1 %}
+    {% assign lead_mark_html = p.content | split: "<li><strong>Yilong Chen<sup>" | size | minus: 1 %}
+    {% assign cofirst = p.content | split: "Yilong Chen<sup>" | size | minus: 1 %}
+    {% assign n_first = lead_md | plus: lead_html | plus: cofirst | minus: lead_mark_md | minus: lead_mark_html %}
+  {% endif %}
+  {% if p.key == "patents" and p.lang == "cn" %}
+    {% assign n_pat = p.content | split: 'name="专利' | size | minus: 1 %}
+    {% assign n_sw = p.content | split: 'name="软著' | size | minus: 1 %}
+  {% endif %}
+  {% if p.key == "fundings" and p.lang == "en" %}{% assign n_fund = p.content | split: "Grant No." | size | minus: 1 %}{% endif %}
+{% endfor %}
+{% assign this_year = site.time | date: "%Y" | plus: 0 %}
+{% assign n_years = this_year | minus: page.research_since %}

@@ -25,4 +25,8 @@ education:
   - { when: "Sep 2011 – Jun 2015", what: B.S. · Mathematics and Applied Mathematics, where: "Xihua University, China" }
 ---
 
-Yilong Chen is a bioinformatics and medical informatics researcher, mainly engaging in medical informatics data mining and bioinformatics data analysis. He has been a principal researcher in 8 national and provincial projects. He was honored as a "Wiley Highly Contributed Author for Open Science in China." He has published over 30 articles in Chinese and English in journals including *Cell Stem Cell*, *Transl Psychiatry*, *Respir Res*, *Comput Methods Programs Biomed*, and etc. He holds 6 authorized invention patents, including 2 as the first inventor, and has received 4 computer software copyrights as the lead developer.
+{% include counts.html %}
+
+Yilong Chen is a data analyst at the West China Biomedical Big Data Center, West China Hospital, and a Ph.D. student in Medical Informatics at Sichuan University. His work focuses on medical informatics data mining and bioinformatics data analysis, including multi-omics data mining, subtyping of depression, applied statistics and environmental health.
+
+He has published {{ n_pub }} papers in Chinese and English in journals such as *Cell Stem Cell*, *The Lancet Healthy Longevity*, *BMC Medicine*, *Translational Psychiatry*, *Respiratory Research* and *Chinese Medical Journal*, {{ n_first }} of them as first or co-first author, and contributed to the textbook *Medical Data Science* (Sichuan University Press). He has participated in {{ n_fund }} research projects funded by the National Natural Science Foundation of China and provincial agencies. He holds {{ n_pat }} granted invention patents (2 as first inventor) and 4 software copyrights as lead developer. He was named a "Wiley Highly Contributed Author for Open Science in China" and rated Excellent in West China Hospital's annual appraisal in 2021, 2023 and 2024.

@@ -4,18 +4,7 @@ layout: default
 {% assign t = site.data.i18n[page.lang] %}
 {% if page.lang == "en" %}{% assign pre = "/en/" %}{% else %}{% assign pre = "/cn/" %}{% endif %}
 
-{% comment %} Counters are computed from the other pages, so they update automatically. {% endcomment %}
-{% assign n_pub = 0 %}{% assign n_pat = 0 %}{% assign n_sw = 0 %}{% assign n_fund = 0 %}
-{% for p in site.pages %}
-  {% if p.key == "publications" and p.lang == "en" %}{% assign n_pub = p.content | split: "Yilong Chen" | size | minus: 1 %}{% endif %}
-  {% if p.key == "patents" and p.lang == "cn" %}
-    {% assign n_pat = p.content | split: 'name="专利' | size | minus: 1 %}
-    {% assign n_sw = p.content | split: 'name="软著' | size | minus: 1 %}
-  {% endif %}
-  {% if p.key == "fundings" and p.lang == "en" %}{% assign n_fund = p.content | split: "Grant No." | size | minus: 1 %}{% endif %}
-{% endfor %}
-{% assign this_year = site.time | date: "%Y" | plus: 0 %}
-{% assign n_years = this_year | minus: page.research_since %}
+{% include counts.html %}
 
 <section class="hero">
   <canvas id="net" aria-hidden="true"></canvas>

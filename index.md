@@ -25,4 +25,8 @@ education:
   - { when: "2011.09 – 2015.06", what: 学士 · 数学与应用数学, where: 西华大学，中国 }
 ---
 
-陈一龙，四川大学华西医院生物医学大数据研究院数据分析师。主要从事医学信息学数据挖掘和生物信息学数据分析。近五年作为主要研究人员参与国家自然科学基金、省厅级项目 8 项。曾获"Wiley威立中国开放科学高贡献作者"。在 *Cell Stem Cell*，*Transl Psychiatry*，*Respir Res*，*Comput Methods Programs Biomed* 等杂志发表中英文文章 30 余篇，授权发明专利 6 项（第一发明人 2 项），以第一开发人员获批计算机软件著作权 4 项。
+{% include counts.html %}
+
+陈一龙，四川大学华西医院生物医学大数据研究院数据分析师，四川大学医学信息学在读博士研究生。主要从事医学信息学数据挖掘与生物信息学数据分析，关注多组学数据挖掘、抑郁症亚型分类、应用统计与环境健康等方向。
+
+在 *Cell Stem Cell*、*The Lancet Healthy Longevity*、*BMC Medicine*、*Translational Psychiatry*、*Respiratory Research*、*Chinese Medical Journal* 等期刊发表中英文论文 {{ n_pub }} 篇，其中第一/共同第一作者 {{ n_first }} 篇；参编教材《医学数据科学》（四川大学出版社）。参与国家自然科学基金、省部级等科研项目 {{ n_fund }} 项。授权发明专利 {{ n_pat }} 项（第一发明人 2 项），以第一开发人员获批计算机软件著作权 4 项。曾获"Wiley 威立中国开放科学高贡献作者"，2021、2023、2024 年度四川大学华西医院年度考核优秀。

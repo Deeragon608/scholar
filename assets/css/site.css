@@ -306,7 +306,7 @@ a.stat:hover::before { transform: scaleX(1); }
 .profile-main, .profile-side { display: grid; gap: 24px; min-width: 0; }
 .about-card { padding: 32px 36px; }
 .about-card p { margin: 0; font-size: 1.08rem; line-height: 2; color: var(--text-2); }
-html[lang="zh-CN"] .about-card p { text-align: justify; }
+.about-card p + p { margin-top: 1em; }
 .interests .section-title { margin-bottom: 1rem; }
 .interest-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .interest { display: flex; align-items: center; gap: 14px; padding: 16px 18px; font-weight: 700; transition: transform .25s, box-shadow .25s; }
