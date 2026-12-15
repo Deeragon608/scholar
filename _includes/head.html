@@ -17,6 +17,8 @@
 <script>
   // Apply the saved theme before first paint to avoid a flash.
   document.documentElement.className += " js";
+  // Safety net: if the main script fails to load, show all content anyway.
+  setTimeout(function () { if (!window.__siteReady) document.documentElement.className = document.documentElement.className.replace(" js", ""); }, 3000);
   (function () {
     try {
       var s = localStorage.getItem("theme");

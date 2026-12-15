@@ -2,6 +2,7 @@
 (function () {
   "use strict";
 
+  window.__siteReady = true;
   var root = document.documentElement;
   var body = document.body;
   var T = {};
@@ -90,26 +91,6 @@
       requestAnimationFrame(step);
     });
   });
-
-  /* ---------- typing effect ---------- */
-  var typed = $(".typed");
-  if (typed) {
-    var words = (typed.getAttribute("data-words") || "").split("|").filter(Boolean);
-    if (reduceMotion || words.length < 2) {
-      typed.textContent = words.join(isCN ? "、" : ", ");
-    } else {
-      var wi = 0, ci = 0, del = false;
-      (function tick() {
-        var w = words[wi];
-        ci += del ? -1 : 1;
-        typed.textContent = w.slice(0, ci);
-        var wait = del ? 45 : 110;
-        if (!del && ci === w.length) { del = true; wait = 1800; }
-        else if (del && ci === 0) { del = false; wi = (wi + 1) % words.length; wait = 350; }
-        setTimeout(tick, wait);
-      })();
-    }
-  }
 
   /* ---------- hero photo tilt ---------- */
   var frame = $(".hero-photo .frame");

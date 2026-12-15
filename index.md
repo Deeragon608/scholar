@@ -4,7 +4,7 @@ permalink: /
 title: 首页
 lang: cn
 key: home
-name: 陈一龙
+display_name: 陈一龙
 name_alt: Yilong Chen
 role: 四川大学华西医院 · 数据分析师 ｜ 医学信息学博士研究生
 research_since: 2018

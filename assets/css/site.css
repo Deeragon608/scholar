@@ -221,10 +221,14 @@ svg { width: 1em; height: 1em; flex: none; }
 .hero-name { margin: 0; font-size: clamp(2.6rem, 6.4vw, 4.6rem); line-height: 1.05; font-weight: 900; letter-spacing: -.03em; }
 .hero-name small { display: block; margin-top: .45rem; font-size: .34em; font-weight: 700; letter-spacing: .02em; color: var(--text-3); }
 .hero-role { margin: 1.1rem 0 .4rem; font-size: 1.1rem; font-weight: 600; color: var(--text); }
-.hero-type { margin: 0 0 1.3rem; font-size: 1.05rem; color: var(--text-2); min-height: 1.8em; }
-.typed { font-weight: 700; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.caret { display: inline-block; width: 2px; height: 1.1em; margin-left: 3px; vertical-align: -3px; background: var(--accent); animation: blink 1s steps(1) infinite; }
-@keyframes blink { 50% { opacity: 0; } }
+.hero-focus { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: .2rem 0 1.4rem; color: var(--text-2); font-size: .98rem; }
+.hero-focus > span:first-child { margin-right: 2px; }
+.focus-chip {
+  display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 999px; font-size: .9rem; font-weight: 700;
+  color: var(--accent); background: var(--accent-soft); border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent);
+}
+.focus-chip:nth-child(odd) { color: var(--accent-2); background: var(--accent-2-soft); border-color: color-mix(in srgb, var(--accent-2) 25%, transparent); }
+.focus-chip svg { width: 15px; height: 15px; }
 .hero-aff { list-style: none; margin: 0 0 1.6rem; padding: 0; display: grid; gap: .35rem; color: var(--text-2); font-size: .95rem; }
 .hero-aff li { display: flex; gap: .6rem; align-items: flex-start; }
 .hero-aff svg { margin-top: .3em; color: var(--accent); }

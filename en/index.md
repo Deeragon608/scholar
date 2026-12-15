@@ -4,7 +4,7 @@ permalink: /en/index/
 title: Home
 lang: en
 key: home
-name: Yilong Chen
+display_name: Yilong Chen
 name_alt: 陈一龙
 role: Data Analyst, West China Hospital · Ph.D. Student in Medical Informatics
 research_since: 2018

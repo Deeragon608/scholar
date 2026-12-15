@@ -22,9 +22,9 @@ layout: default
   <div class="container hero-grid">
     <div class="hero-text">
       <p class="eyebrow reveal">{{ t.hello }}</p>
-      <h1 class="hero-name reveal"><span class="grad">{{ page.name }}</span><small>{{ page.name_alt }}</small></h1>
+      <h1 class="hero-name reveal"><span class="grad">{{ page.display_name }}</span><small>{{ page.name_alt }}</small></h1>
       <p class="hero-role reveal">{{ page.role }}</p>
-      <p class="hero-type reveal">{{ t.role_prefix }} <span class="typed" data-words="{{ page.interests | map: 'name' | join: '|' }}"></span><span class="caret"></span></p>
+      <div class="hero-focus reveal"><span>{{ t.role_prefix }}</span>{% for i in page.interests %}<span class="focus-chip"><svg><use href="#i-{{ i.icon }}"/></svg>{{ i.name }}</span>{% endfor %}</div>
       <ul class="hero-aff reveal">
         {% for a in page.affiliations %}<li><svg><use href="#i-building"/></svg>{{ a }}</li>{% endfor %}
         <li><svg><use href="#i-pin"/></svg>{{ page.address }}</li>
@@ -33,7 +33,7 @@ layout: default
     </div>
     <div class="hero-photo reveal">
       <div class="ring"></div>
-      <div class="frame"><img src="{{ site.owner.photo }}" alt="{{ page.name }}" width="608" height="912"></div>
+      <div class="frame"><img src="{{ site.owner.photo }}" alt="{{ page.display_name }}" width="608" height="912"></div>
       <div class="orbit"><span></span><span></span><span></span></div>
     </div>
   </div>
@@ -45,21 +45,6 @@ layout: default
   <a class="stat reveal" href="{{ pre }}patents/"><svg><use href="#i-code"/></svg><b class="count" data-to="{{ n_sw }}">{{ n_sw }}</b><span>{{ t.stats.software }}</span></a>
   <a class="stat reveal" href="{{ pre }}fundings/"><svg><use href="#i-coin"/></svg><b class="count" data-to="{{ n_fund }}">{{ n_fund }}</b><span>{{ t.stats.fundings }}</span></a>
   <div class="stat reveal"><svg><use href="#i-clock"/></svg><b class="count" data-to="{{ n_years }}" data-suffix="+">{{ n_years }}+</b><span>{{ t.stats.years }}</span></div>
-</section>
-
-<section class="container section about">
-  <div class="card prose reveal">
-    <h2 class="section-title">{{ t.about }}</h2>
-{{ content }}
-  </div>
-  <div class="interests">
-    <h2 class="section-title reveal">{{ t.interests }}</h2>
-    <div class="interest-grid">
-      {% for i in page.interests %}
-      <div class="interest card reveal" style="--d: {{ forloop.index0 }}"><span class="ico"><svg><use href="#i-{{ i.icon }}"/></svg></span><span>{{ i.name }}</span></div>
-      {% endfor %}
-    </div>
-  </div>
 </section>
 
 <section class="container section">
@@ -79,6 +64,22 @@ layout: default
     </div>
   </div>
 </section>
+
+<section class="container section about">
+  <div class="card prose reveal">
+    <h2 class="section-title">{{ t.about }}</h2>
+{{ content }}
+  </div>
+  <div class="interests">
+    <h2 class="section-title reveal">{{ t.interests }}</h2>
+    <div class="interest-grid">
+      {% for i in page.interests %}
+      <div class="interest card reveal" style="--d: {{ forloop.index0 }}"><span class="ico"><svg><use href="#i-{{ i.icon }}"/></svg></span><span>{{ i.name }}</span></div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
 
 <section class="container section latest" id="latest" data-src="{{ pre }}publications/" hidden>
   <div class="section-head reveal">
