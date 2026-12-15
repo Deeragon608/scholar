@@ -210,6 +210,7 @@
   if (body.classList.contains("page-publications") && content) {
     var groups = [];
     $$("h3", content).forEach(function (h) {
+      if (h.closest(".books")) return; // books are listed separately, not per year
       var ul = h.nextElementSibling;
       while (ul && ul.tagName !== "UL" && ul.tagName !== "H3") ul = ul.nextElementSibling;
       if (!ul || ul.tagName !== "UL") return;
@@ -310,7 +311,7 @@
   if (latest && window.fetch && window.DOMParser) {
     fetch(latest.getAttribute("data-src")).then(function (r) { return r.ok ? r.text() : Promise.reject(); }).then(function (html) {
       var doc = new DOMParser().parseFromString(html, "text/html");
-      var items = $$("#content h3 + ul > li", doc).slice(0, 3);
+      var items = $$("#content > h3 + ul > li", doc).slice(0, 3);
       if (!items.length) return;
       var ol = $(".latest-list", latest);
       items.forEach(function (li, i) {
@@ -325,24 +326,41 @@
 
   /* ---------- fundings: cards + timeline ---------- */
   if (body.classList.contains("page-fundings") && content) {
-    var reCN = /^(.+?)\s*·\s*(.+?)《(.+)》\s*[(（](.+?)[)）]\s*[，,]\s*(.+?)\s*[，,]\s*(\d{4})\.(\d{1,2})\s*[-–]\s*(\d{4})\.(\d{1,2})/;
+    // Level comes from the section heading above each list; it drives colour and order.
+    var LEVELS = [
+      { re: /国家|national/i, cls: "lv1" },
+      { re: /省部|provincial/i, cls: "lv2" },
+      { re: /厅局|市|municipal|departmental/i, cls: "lv3" },
+      { re: /校|院|institution/i, cls: "lv4" }
+    ];
+    var levelOf = function (text) {
+      for (var i = 0; i < LEVELS.length; i++) if (LEVELS[i].re.test(text)) return i;
+      return -1;
+    };
+    var reCN = /^([^《·]+?)\s*(?:·\s*([^《]+?))?\s*《(.+)》\s*[(（](.+?)[)）]\s*[，,]\s*(.+?)\s*[，,]\s*(\d{4})\.(\d{1,2})\s*[-–]\s*(\d{4})\.(\d{1,2})/;
     var reEN = /^(\d{4})\.(\d{1,2})\s*[-–]\s*(\d{4})\.(\d{1,2}):\s*(.+?),\s*Fund(?:ed with|ing)\s*(\S+)\s*by\s*(.+?)\s*\(Grant No\.\s*(.+?)\)\s*$/;
     var projects = [];
     $$("ul", content).forEach(function (ul) {
       var lis = $$(":scope > li", ul), parsed = [];
+      var head = ul.previousElementSibling;
+      while (head && head.tagName !== "H3") head = head.previousElementSibling;
+      var lv = head ? levelOf(head.textContent) : -1;
+      if (head && lv >= 0) { head.classList.add("lv-head", LEVELS[lv].cls); head.setAttribute("data-count", lis.length); }
       lis.forEach(function (li) {
         var s = li.textContent.trim(), m, p = null;
         if ((m = s.match(reCN))) p = { agency: m[1], kind: m[2], title: m[3], grant: m[4], amount: m[5], s: +m[6] + (m[7] - 1) / 12, e: +m[8] + m[9] / 12, period: m[6] + "." + m[7] + " – " + m[8] + "." + m[9] };
         else if ((m = s.match(reEN))) p = { agency: m[7], kind: "", title: m[5], grant: m[8], amount: m[6], s: +m[1] + (m[2] - 1) / 12, e: +m[3] + m[4] / 12, period: m[1] + "." + m[2] + " – " + m[3] + "." + m[4] };
-        if (p) { p.li = li; parsed.push(p); }
+        if (p) { p.li = li; p.lv = lv; p.level = head ? head.textContent.trim() : ""; parsed.push(p); }
       });
       if (!parsed.length || parsed.length !== lis.length) return; // leave unknown formats untouched
       ul.classList.add("funds");
+      if (lv >= 0) ul.classList.add(LEVELS[lv].cls);
       parsed.forEach(function (p) {
         var now = new Date(), t = now.getFullYear() + now.getMonth() / 12;
         var pct = Math.max(0, Math.min(1, (t - p.s) / (p.e - p.s))) * 100;
         p.li.innerHTML =
-          '<div class="f-top"><span class="f-agency">' + p.agency + (p.kind ? " · " + p.kind : "") + '</span><span class="f-period">' + p.period + "</span></div>" +
+          '<div class="f-top"><span class="f-level">' + p.level + '</span><span class="f-period">' + p.period + "</span></div>" +
+          '<div class="f-agency">' + p.agency + (p.kind ? " · " + p.kind : "") + "</div>" +
           '<div class="f-title">' + p.title + "</div>" +
           '<div class="f-bar" title="' + Math.round(pct) + '%"><i style="width:' + pct + '%"></i></div>' +
           '<div class="f-meta"><b>' + p.amount + "</b><code>" + T.funds.grant + " " + p.grant + "</code></div>";
@@ -373,8 +391,9 @@
         var lab = el("span", null, y); lab.style.left = pos(y); axis.appendChild(lab);
         var gl = el("i", "gantt-grid"); gl.style.left = pos(y); rows.appendChild(gl);
       }
-      projects.slice().sort(function (a, b) { return a.s - b.s; }).forEach(function (p, i) {
-        var row = el("div", "gantt-row"), b = el("div", "gantt-bar", p.grant);
+      // Rows grouped by level (most important first), then by start date.
+      projects.slice().sort(function (a, b) { return (a.lv - b.lv) || (a.s - b.s); }).forEach(function (p, i) {
+        var row = el("div", "gantt-row"), b = el("div", "gantt-bar " + (p.lv >= 0 ? LEVELS[p.lv].cls : ""), p.grant);
         b.style.left = pos(p.s);
         b.style.width = ((p.e - p.s) / span * 100) + "%";
         b.style.transitionDelay = (i * 70) + "ms";
@@ -391,7 +410,12 @@
         var today = el("div", "gantt-today"); today.style.left = pos(nowV); today.setAttribute("data-label", T.funds.today); rows.appendChild(today);
       }
       inner.appendChild(axis); inner.appendChild(rows);
-      g.appendChild(el("div", "gantt-title", T.funds.timeline));
+      var legend = [];
+      $$("h3.lv-head", content).forEach(function (h) {
+        var c = LEVELS[levelOf(h.textContent)].cls;
+        legend.push('<span><i class="' + c + '"></i>' + h.textContent.trim() + " · " + h.getAttribute("data-count") + "</span>");
+      });
+      g.appendChild(el("div", "gantt-title", "<span>" + T.funds.timeline + '</span><span class="gantt-legend">' + legend.join("") + "</span>"));
       g.appendChild(inner);
       var anchor = $("h3", content) || content.firstChild;
       content.insertBefore(g, anchor);

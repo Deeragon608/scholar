@@ -4,13 +4,20 @@ permalink: /cn/publications/
 title: 科研成果
 key: publications
 eyebrow: Research Output
-subtitle: 2019 年至今发表的学术论文
+subtitle: 2019 年至今发表的学术论文与著作
 lang: cn
 ---
 
 **主要科研成果** (2019年 - 至今)<br>
 **<sup>\*</sup>** 表示通讯作者<br>
 **<sup>\#</sup>** 表示共同第一作者<br>
+
+<div class="books" markdown="0">
+  <h3>著作</h3>
+  <ul>
+    <li><span class="book-title">《医学数据科学》</span>张伟 主编，四川大学出版社，2024 年。ISBN 978-7-5690-6562-6。<span class="book-role">参编 · 编写约 2 万字</span></li>
+  </ul>
+</div>
 
 ### 2026
 - Lina Yang<sup>\#</sup>,  **Yilong Chen<sup>\#</sup>**, Fan Guo, Bo Wang, Zhiye Ying, Yalan Kuang, Xiaoxi Zeng, Liang Ma<sup>\*</sup>, Haopeng Yu<sup>\*</sup> & Ping Fu<sup>\*</sup> (2026). Transcription factor ATF3 aggravates kidney fibrosis by maintaining the state of histone H3 lysine 27 acetylation. *Chinese Medical Journal, 139*(2):253-264. <a href="https://journals.lww.com/cmj/fulltext/9900/transcription_factor_atf3_aggravates_kidney.1416.aspx" style="color:#0000FF;">doi:10.1097/CM9.0000000000003425</a>

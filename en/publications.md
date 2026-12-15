@@ -4,13 +4,20 @@ permalink: /en/publications/
 title: Publications
 key: publications
 eyebrow: Research Output
-subtitle: Peer-reviewed articles since 2019
+subtitle: Peer-reviewed articles and books since 2019
 lang: en
 ---
 
 **Refereed Publications** (from 2019 to present)<br>
 **<sup>\*</sup>** indicates the corresponding author<br>
 **<sup>\#</sup>** indicates equal contribution and shared first authorship
+
+<div class="books" markdown="0">
+  <h3>Books</h3>
+  <ul>
+    <li><span class="book-title"><em>Medical Data Science</em> (医学数据科学)</span>Wei Zhang (Ed.), Sichuan University Press, 2024. ISBN 978-7-5690-6562-6.<span class="book-role">Contributing author · ~20,000 Chinese characters</span></li>
+  </ul>
+</div>
 
 ### 2026
 - Lina Yang<sup>\#</sup>,  **Yilong Chen<sup>\#</sup>**, Fan Guo, Bo Wang, Zhiye Ying, Yalan Kuang, Xiaoxi Zeng, Liang Ma<sup>\*</sup>, Haopeng Yu<sup>\*</sup> & Ping Fu<sup>\*</sup> (2026). Transcription factor ATF3 aggravates kidney fibrosis by maintaining the state of histone H3 lysine 27 acetylation. *Chinese Medical Journal, 139*(2):253-264. <a href="https://journals.lww.com/cmj/fulltext/9900/transcription_factor_atf3_aggravates_kidney.1416.aspx" style="color:#0000FF;">doi:10.1097/CM9.0000000000003425</a>
