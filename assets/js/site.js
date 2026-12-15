@@ -60,7 +60,8 @@
   if (toTop) {
     toTop.addEventListener("click", function (e) {
       e.preventDefault();
-      window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
+      if ("scrollBehavior" in root.style) window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
+      else window.scrollTo(0, 0); // older browsers without smooth scrolling
     });
   }
 
