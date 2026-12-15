@@ -1,43 +1,29 @@
 title: Yilong Chen
-# tagline: Here is personal website of Yilong Chen. Powered by Jekyll, based on the Minimal Mistakes theme.
-# description: Two roads diverged in woods, I took the one less traveled by.
-#Comment out url when working locally to resolve base urls correctly
-site: 
-  url: https://yilongchen.com
-  baseurl: ""
+description: Yilong Chen (陈一龙) — medical informatics & bioinformatics, West China Hospital, Sichuan University.
 
-# Owner/author information
+url: https://yilongchen.com
+baseurl: ""
+
+# Owner / contact links shown on the home page and in the footer.
+# Leave a field empty (or comment it out) to hide that link.
 owner:
   name: Yilong Chen
-  avatar: chenyilong_head.jpg
- # bio:
+  name_cn: 陈一龙
+  avatar: /images/chenyilong_head.jpg
+  photo: /images/chenyilong.jpg
   email: chenyilong@scu.edu.cn
-  # cv: https://yilongchen.com/file/CV-chenyilong.pdf
-  # Social networking links are used in author-bio sidebar. Update and remove as you like.
   github: Deeragon608
-  # linkedin: hanlincai
   orcid: 0000-0002-5127-2247
   scholar: https://scholar.google.com/citations?user=Svms1KAAAAAJ&hl=en
   researchgate: https://www.researchgate.net/profile/Yilong-Chen-2
-  # zhihu: https://www.zhihu.com/people/chlire
-  # facebook: 
-  # instagram: 
-  # lastfm:
-  # tumblr:
-  # For Google Authorship https://plus.google.com/authorship
-  # google_plus:
 
-# Analytics and webmaster tools stuff goes here
-# https://search.google.com/search-console/ownership
-# google_verify: "jYmJhcPzykFwtRkMtZRnJ7ZQqLRuGOP5nUJ2qGfQyM8"
+# Visitor statistics. Fill in your OWN Google Analytics 4 measurement ID
+# (looks like G-XXXXXXXXXX) to enable it; leave empty to disable.
+google_analytics: ""
 
-# https://ssl.bing.com/webmaster/configure/verify/ownership Option 2 content= goes here
-# bing_verify: ""
-
-# Links to include in top navigation
-# For external links add external: true
+# Top navigation
 en_links:
-  - title: Introduction
+  - title: Home
     url: /en/index/
   - title: Publications
     url: /en/publications/
@@ -49,7 +35,7 @@ en_links:
     url: /en/awards/
 
 cn_links:
-  - title: 个人介绍
+  - title: 首页
     url: /
   - title: 科研成果
     url: /cn/publications/
@@ -60,39 +46,13 @@ cn_links:
   - title: 荣誉
     url: /cn/awards/
 
-# http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
-timezone: China/Beijing
-future: true
+timezone: Asia/Shanghai
+markdown: kramdown
 highlighter: rouge
-# markdown: kramdown
-# markdown: redcarpet
-# pygments: true
-
-
-# https://github.com/mojombo/jekyll/wiki/Permalinks
-permalink:   /:categories/:title
-
+permalink: /:categories/:title
 
 kramdown:
   auto_ids: true
-  footnote_nr: 1
   entity_output: as_char
-  toc_levels: 1..6
-  enable_coderay: false
 
-  # coderay:
-  #   coderay_line_numbers:
-  #   coderay_line_numbers_start: 1
-  #   coderay_tab_width: 4
-  #   coderay_bold_every: 10
-  #   coderay_css: class
-
-
-# disqus settings:
-disqus:
-  shortname: yilong
-
-include: [".htaccess"]
-exclude: ["lib", "config.rb", "Capfile", "config", "log", "Rakefile", "Rakefile.rb", "tmp", "less", "minimal-mistakes.sublime-project", "minimal-mistakes.sublime-workspace"]
-
-# Latest update in 2023/11/13 by Yilong Chen.
+exclude: ["README.md", "LICENSE", "CNAME"]
