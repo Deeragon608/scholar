@@ -56,6 +56,13 @@
   }
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
+  // The nav is sticky, so jumping to "#top" would not move; scroll the window instead.
+  if (toTop) {
+    toTop.addEventListener("click", function (e) {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
+    });
+  }
 
   /* ---------- reveal on scroll ---------- */
   var io = "IntersectionObserver" in window ? new IntersectionObserver(function (entries) {
