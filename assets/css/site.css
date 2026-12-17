@@ -538,6 +538,8 @@ ul.funds > li:hover, ul.funds > li.hl { transform: translateY(-3px); box-shadow:
 .page-awards .prose ul li:hover { transform: translateX(4px); border-color: var(--gold); }
 .page-awards .prose ul li strong { color: var(--gold); }
 .aw-meta { display: block; margin-top: 4px; font-size: .82rem; line-height: 1.6; color: var(--text-3); }
+.aw-meta a { font-weight: 600; }
+.aw-meta a::after { content: " ↗"; }
 .aw-meta b { display: inline-block; margin-right: 2px; padding: 0 8px; border-radius: 6px; font-size: .74rem; font-weight: 700; color: var(--accent); background: var(--accent-soft); }
 
 /* ---------- lightbox ---------- */

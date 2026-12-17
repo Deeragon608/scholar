@@ -4,7 +4,7 @@ permalink: /cn/awards/
 title: 荣誉
 key: awards
 eyebrow: Honors
-subtitle: 荣誉与竞赛获奖
+subtitle: 荣誉、竞赛获奖与专业认证
 lang: cn
 ---
 
@@ -48,3 +48,19 @@ lang: cn
 - 全国大学生数学建模竞赛四川赛区**三等奖**<span class="aw-meta"><b>第一完成人</b> · 中国工业与应用数学学会、四川省教育厅高等教育处</span>
 - 第四届"创新杯"大学生数学建模挑战赛**三等奖**<span class="aw-meta"><b>第一完成人</b> · 中国大学生科技创新协会、"创新杯"大学生数学建模挑战赛组委会</span>
 - 第十届五一数学建模联赛**三等奖**<span class="aw-meta"><b>第一完成人</b> · 江苏省工业与应用数学学会、中国矿业大学、徐州市工业与应用数学学会</span>
+
+### 专业认证与进修
+
+#### 2018
+
+- **SAS Certified Advanced Programmer for SAS 9**（SAS 高级程序员认证）<span class="aw-meta"><b>官方认证</b> · SAS Institute · 2018.01.31 · 证书编号 AP023019v9</span>
+- Coursera 在线课程 <em>Machine Learning</em>（Andrew Ng 主讲）**结业证书**<span class="aw-meta">斯坦福大学授权 · 2018.02.23 · <a href="https://coursera.org/verify/L628UGDK4MK5" target="_blank" rel="noopener">在线验证</a></span>
+- Coursera 在线课程 <em>Applied Text Mining in Python</em> **结业证书**<span class="aw-meta">密歇根大学授权 · 2018.01.09 · <a href="https://coursera.org/verify/N8GCCGZNZQ24" target="_blank" rel="noopener">在线验证</a></span>
+- Coursera 在线课程 <em>Applied Machine Learning in Python</em> **结业证书**<span class="aw-meta">密歇根大学授权 · 2018.01.08 · <a href="https://coursera.org/verify/JCBS9UG5HGU2" target="_blank" rel="noopener">在线验证</a></span>
+- Coursera 在线课程 <em>Applied Plotting, Charting & Data Representation in Python</em> **结业证书**<span class="aw-meta">密歇根大学授权 · 2018.01.08 · <a href="https://coursera.org/verify/8WARHRDANXC7" target="_blank" rel="noopener">在线验证</a></span>
+- Coursera 在线课程 <em>Introduction to Data Science in Python</em> **结业证书**<span class="aw-meta">密歇根大学授权 · 2018.01.05 · <a href="https://coursera.org/verify/D5FWSXES26TN" target="_blank" rel="noopener">在线验证</a></span>
+- Coursera 在线课程 <em>Programming for Everybody (Getting Started with Python)</em> **结业证书**<span class="aw-meta">密歇根大学授权 · 2018.01.03 · <a href="https://coursera.org/verify/M4ZPDN5K9JWK" target="_blank" rel="noopener">在线验证</a></span>
+
+#### 2017
+
+- **SAS Certified Base Programmer for SAS 9**（SAS 基础程序员认证）<span class="aw-meta"><b>官方认证</b> · SAS Institute · 2017.12.18 · 证书编号 BP076681v9</span>

@@ -4,7 +4,7 @@ permalink: /en/awards/
 title: Awards
 key: awards
 eyebrow: Honors
-subtitle: Honors & competition awards
+subtitle: Honors, competition awards & certifications
 lang: en
 ---
 
@@ -48,3 +48,19 @@ lang: en
 - **Third Prize**, Contemporary Undergraduate Mathematical Contest in Modeling (CUMCM), Sichuan Division<span class="aw-meta"><b>First team member</b> · China Society for Industrial and Applied Mathematics; Higher Education Division, Sichuan Provincial Department of Education</span>
 - **Third Prize**, the 4th "Innovation Cup" College Student Mathematical Modeling Challenge<span class="aw-meta"><b>First team member</b> · China University Students' Association for Science and Technology Innovation</span>
 - **Third Prize**, the 10th "Wu Yi" (May Day) Mathematical Contest in Modeling League<span class="aw-meta"><b>First team member</b> · Jiangsu and Xuzhou Societies for Industrial and Applied Mathematics; China University of Mining and Technology</span>
+
+### Certifications & Training
+
+##### 2018
+
+- **SAS Certified Advanced Programmer for SAS 9**<span class="aw-meta"><b>Official certification</b> · SAS Institute · 31 Jan 2018 · Certificate No. AP023019v9</span>
+- **Course Certificate**, <em>Machine Learning</em> (taught by Andrew Ng), Coursera<span class="aw-meta">Authorized by Stanford University · 2018-02-23 · <a href="https://coursera.org/verify/L628UGDK4MK5" target="_blank" rel="noopener">Verify</a></span>
+- **Course Certificate**, <em>Applied Text Mining in Python</em>, Coursera<span class="aw-meta">Authorized by University of Michigan · 2018-01-09 · <a href="https://coursera.org/verify/N8GCCGZNZQ24" target="_blank" rel="noopener">Verify</a></span>
+- **Course Certificate**, <em>Applied Machine Learning in Python</em>, Coursera<span class="aw-meta">Authorized by University of Michigan · 2018-01-08 · <a href="https://coursera.org/verify/JCBS9UG5HGU2" target="_blank" rel="noopener">Verify</a></span>
+- **Course Certificate**, <em>Applied Plotting, Charting & Data Representation in Python</em>, Coursera<span class="aw-meta">Authorized by University of Michigan · 2018-01-08 · <a href="https://coursera.org/verify/8WARHRDANXC7" target="_blank" rel="noopener">Verify</a></span>
+- **Course Certificate**, <em>Introduction to Data Science in Python</em>, Coursera<span class="aw-meta">Authorized by University of Michigan · 2018-01-05 · <a href="https://coursera.org/verify/D5FWSXES26TN" target="_blank" rel="noopener">Verify</a></span>
+- **Course Certificate**, <em>Programming for Everybody (Getting Started with Python)</em>, Coursera<span class="aw-meta">Authorized by University of Michigan · 2018-01-03 · <a href="https://coursera.org/verify/M4ZPDN5K9JWK" target="_blank" rel="noopener">Verify</a></span>
+
+##### 2017
+
+- **SAS Certified Base Programmer for SAS 9**<span class="aw-meta"><b>Official certification</b> · SAS Institute · 18 Dec 2017 · Certificate No. BP076681v9</span>
