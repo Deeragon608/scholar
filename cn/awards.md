@@ -30,21 +30,21 @@ lang: cn
 
 #### 2026
 
-- "挑战杯"四川大学 2025-2026 年度大学生创业计划竞赛**三等奖**（作品：《中国人群基因加速快检技术研发及先天性心脏病新生儿快筛应用》，第一完成人）<br>
+- "挑战杯"四川大学 2025-2026 年度大学生创业计划竞赛**三等奖**<span class="aw-meta"><b>第一完成人</b> · 作品《中国人群基因加速快检技术研发及先天性心脏病新生儿快筛应用》 · 共青团四川大学委员会</span>
 
 #### 2021
 
-- SG Healthcare AI Datathon & EXPO 2021（新加坡国立大学 Saw Swee Hock 公共卫生学院、新加坡国立大学医学组织 NUHS 等主办）参赛证书 **Certificate of Participation**<br>
+- SG Healthcare AI Datathon & EXPO 2021 **参赛证书（Certificate of Participation）**<span class="aw-meta">新加坡国立大学 Saw Swee Hock 公共卫生学院、新加坡国立大学医疗集团（NUHS）等主办 · 2021.11.27–12.05</span>
 
 #### 2014
 
-- 第七届华中地区大学生数学建模邀请赛**二等奖**<br>
-- MathorCup Global Collegiate Mathematical Contest in Modeling Certificate of Achievement **Third Prize**<br>
+- 第七届华中地区大学生数学建模邀请赛**二等奖**<span class="aw-meta"><b>第一完成人</b> · 武汉工业与应用数学学会</span>
+- MathorCup 全球大学生数学建模挑战赛**三等奖**（Certificate of Achievement）<span class="aw-meta"><b>第一完成人</b> · MathorCup 全球大学生数学建模挑战赛组委会</span>
 
 #### 2013
 
-- 第六届“认证杯”数学中国数学建模网络挑战赛全国比赛第一阶段**二等奖**<br>
-- 第六届“认证杯”数学中国数学建模网络挑战赛全国比赛第二阶段**三等奖**<br>
-- 全国大学生数学建模竞赛四川赛区**三等奖**<br>
-- 第四届“创新杯”大学生数学建模挑战赛**三等奖**<br>
-- 第十届五一数学建模联赛**三等奖**<br>
+- 第六届"认证杯"数学中国数学建模网络挑战赛全国比赛第一阶段**二等奖**<span class="aw-meta"><b>第一完成人</b> · 基础认证，证书编号 20130101032304 · 内蒙古自治区数学学会、全球数学建模能力认证中心</span>
+- 第六届"认证杯"数学中国数学建模网络挑战赛全国比赛第二阶段**三等奖**<span class="aw-meta"><b>第一完成人</b> · 高级认证，证书编号 20130203042304 · 内蒙古自治区数学学会、全球数学建模能力认证中心</span>
+- 全国大学生数学建模竞赛四川赛区**三等奖**<span class="aw-meta"><b>第一完成人</b> · 中国工业与应用数学学会、四川省教育厅高等教育处</span>
+- 第四届"创新杯"大学生数学建模挑战赛**三等奖**<span class="aw-meta"><b>第一完成人</b> · 中国大学生科技创新协会、"创新杯"大学生数学建模挑战赛组委会</span>
+- 第十届五一数学建模联赛**三等奖**<span class="aw-meta"><b>第一完成人</b> · 江苏省工业与应用数学学会、中国矿业大学、徐州市工业与应用数学学会</span>
